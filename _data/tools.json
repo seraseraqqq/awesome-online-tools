@@ -2153,11 +2153,19 @@
     "pricing": "Free",
     "url": "https://sabmuft.in/"
   },
-    {
+  {
     "name": "ToolsOfWeb",
     "url": "https://www.toolsofweb.com",
     "description": "75 free browser-based tools for PDFs, images, text, developers and calculators, with no sign-up, watermarks or uploads.",
     "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PowerDeck Lab",
+    "url": "https://www.powerdecklab.com/tools/",
+    "description": "Free browser calculators for portable power station battery runtime, MPPT solar panel recharge time, and appliance load sizing.",
+    "category": "Calculator Tools",
     "pricing": "Free",
     "featured": false
   }
